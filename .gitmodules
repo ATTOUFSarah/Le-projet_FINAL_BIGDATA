@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/Yahfdhou/Frontend_BigData.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/ATTOUFSarah/Projet_Big_Data_Backend.git
